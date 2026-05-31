@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+._*
+
+# Node dependencies (re-installable via npm install)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Frontend build output
+frontend/dist/
+frontend/.vite/
+
+# Backend runtime data (regenerated at runtime)
+backend/seismolore.db
+backend/seismolore.db-journal
+
+# Python waveform service
+backend/python/__pycache__/
+backend/python/*.pyc
+backend/python/.venv/
+backend/python/venv/
+
+# Waveform cache (regenerated on demand from FDSN; >100MB if all events cached)
+backend/python/cache/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Arduino IDE temporary build artifacts (if any leak into the sketch dir)
+arduino/*/build/
+
+# Environment / secrets (currently none, but guard against future)
+.env
+.env.local
