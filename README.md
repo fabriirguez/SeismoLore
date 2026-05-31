@@ -11,10 +11,14 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-ffffff?style=for-the-badge&labelColor=000000" alt="MIT License"/></a>
-  <img src="https://img.shields.io/badge/UCJC-2025--2026-ffffff?style=for-the-badge&labelColor=000000" alt="UCJC"/>
-  <a href="https://github.com/fabriirguez/SeismoLore/stargazers"><img src="https://img.shields.io/github/stars/fabriirguez/SeismoLore?style=for-the-badge&labelColor=000000&color=ffffff" alt="Stars"/></a>
-  <a href="https://github.com/fabriirguez/SeismoLore"><img src="https://img.shields.io/badge/status-stable-ffffff?style=for-the-badge&labelColor=000000" alt="Status"/></a>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/ObsPy-FF7700?style=for-the-badge" alt="ObsPy"/>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License"/></a>
+  <img src="https://img.shields.io/badge/UCJC-2025--2026-1e90ff?style=for-the-badge" alt="UCJC"/>
+  <img src="https://img.shields.io/badge/status-stable-2ea44f?style=for-the-badge" alt="Status"/>
 </p>
 
 <p align="center">
