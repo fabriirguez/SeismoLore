@@ -1,4 +1,8 @@
-<h1 align="center">🌍 SeismoLore</h1>
+<p align="center">
+  <img src="docs/images/logo-worldlore.png" alt="WorldLore logo" width="160"/>
+</p>
+
+<h1 align="center">SeismoLore</h1>
 
 <p align="center">
   <i>A citizen seismograph that detects local vibrations with custom hardware<br>
@@ -7,21 +11,17 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License"/></a>
-  <img src="https://img.shields.io/badge/Arduino-UNO_R3-00979D?logo=arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/Node.js-18+-339933?logo=nodedotjs&logoColor=white" alt="Node"/>
-  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/ObsPy-1.5-FF7700" alt="ObsPy"/>
-  <img src="https://img.shields.io/badge/UCJC-2025--2026-1e90ff" alt="UCJC"/>
-  <a href="https://github.com/fabriirguez/SeismoLore/stargazers"><img src="https://img.shields.io/github/stars/fabriirguez/SeismoLore?color=BC4E99" alt="Stars"/></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-ffffff?style=for-the-badge&labelColor=000000" alt="MIT License"/></a>
+  <img src="https://img.shields.io/badge/UCJC-2025--2026-ffffff?style=for-the-badge&labelColor=000000" alt="UCJC"/>
+  <a href="https://github.com/fabriirguez/SeismoLore/stargazers"><img src="https://img.shields.io/github/stars/fabriirguez/SeismoLore?style=for-the-badge&labelColor=000000&color=ffffff" alt="Stars"/></a>
+  <a href="https://github.com/fabriirguez/SeismoLore"><img src="https://img.shields.io/badge/status-stable-ffffff?style=for-the-badge&labelColor=000000" alt="Status"/></a>
 </p>
 
 <p align="center">
-  <a href="#-the-three-modes"><b>Features</b></a> ·
-  <a href="#-hardware"><b>Hardware</b></a> ·
-  <a href="#-quick-start"><b>Quick start</b></a> ·
-  <a href="DEMO.md"><b>Demo script</b></a> ·
+  <a href="#-the-three-modes"><b>Features</b></a> &nbsp;·&nbsp;
+  <a href="#-hardware"><b>Hardware</b></a> &nbsp;·&nbsp;
+  <a href="#-quick-start"><b>Quick start</b></a> &nbsp;·&nbsp;
+  <a href="DEMO.md"><b>Demo script</b></a> &nbsp;·&nbsp;
   <a href="INFORME.pdf"><b>Report (PDF)</b></a>
 </p>
 
@@ -30,29 +30,29 @@
 </p>
 
 <p align="center">
-  Part of the <a href="#-part-of-the-worldlore-ecosystem"><b>WorldLore</b> ecosystem</a> · Final project for <i>UCJC 2025–2026</i>
+  <sub>Part of the <a href="#-part-of-the-worldlore-ecosystem"><b>WorldLore</b></a> ecosystem · Final project for <i>UCJC 2025–2026</i></sub>
 </p>
 
 ---
 
-## 📑 Table of contents
+## 📑 Contents
 
-1. [🌍 What is SeismoLore?](#-what-is-seismolore)
-2. [🎬 The three modes](#-the-three-modes)
-3. [🏗️ Architecture](#%EF%B8%8F-architecture)
-4. [🔧 Hardware](#-hardware)
-5. [⚡ Quick start](#-quick-start)
-6. [🧠 How it works (in depth)](#-how-it-works-in-depth)
-7. [✅ Validation results](#-validation-results)
-8. [🛠️ Tech stack](#%EF%B8%8F-tech-stack)
-9. [📂 Repository layout](#-repository-layout)
-10. [🌐 Part of the WorldLore ecosystem](#-part-of-the-worldlore-ecosystem)
-11. [🎓 Academic context](#-academic-context)
-12. [📄 License](#-license)
+1. [▸ What is SeismoLore?](#-what-is-seismolore)
+2. [▸ The three modes](#-the-three-modes)
+3. [▸ Architecture](#-architecture)
+4. [▸ Hardware](#-hardware)
+5. [▸ Quick start](#-quick-start)
+6. [▸ How it works (in depth)](#-how-it-works-in-depth)
+7. [▸ Validation results](#-validation-results)
+8. [▸ Tech stack](#-tech-stack)
+9. [▸ Repository layout](#-repository-layout)
+10. [▸ Part of the WorldLore ecosystem](#-part-of-the-worldlore-ecosystem)
+11. [▸ Academic context](#-academic-context)
+12. [▸ License](#-license)
 
 ---
 
-## 🌍 What is SeismoLore?
+## ▸ What is SeismoLore?
 
 A homemade seismic detection system that combines a **local sensor** (Arduino +
 MPU6050 accelerometer) with **official USGS data** and **automatically
@@ -79,20 +79,20 @@ labelled **"correlated"** with that event (magnitude, place and USGS link).
 
 ---
 
-## 🎬 The three modes
+## ▸ The three modes
 
 A radio in the web UI (and the button on every earthquake of the map) switches
 between three operating modes — all of them feed the same on-device state
 machine (P-wave / S-wave detection + Richter classification).
 
-### 🛰️ Mode 1 — Live sensor
+### ▪ Mode 1 — Live sensor
 
 Hit the desk near the Arduino. The MPU6050 detects the vibration, the LEDs
 sequence **green → yellow → red**, the buzzer chirps briefly, and a detection
 card appears on the dashboard with amplitude, P-to-S delta and any USGS event
 that matches it temporally.
 
-### 📜 Mode 2 — Replay a historic earthquake
+### ▪ Mode 2 — Replay a historic earthquake
 
 <p align="center">
   <img src="docs/images/02-web-tohoku-replay.jpg" alt="Tōhoku 2011 replay in progress: dashboard with map, control panel and detection cards" width="820"/>
@@ -102,10 +102,10 @@ Four famous earthquakes are pre-cached and ready to replay instantly:
 
 | Preset | Real magnitude | Station chosen automatically |
 |---|---|---|
-| 🇪🇸 Lorca, Spain (2011) | M5.1 | XB.PS61 (IberArray temporary array) |
-| 🇯🇵 Tōhoku, Japan (2011) | M9.0 | PS.TSK (Tsukuba) |
-| 🇳🇵 Gorkha, Nepal (2015) | M7.8 | IO.EVN (Indian Ocean GSN) |
-| 🇹🇷 Pazarcık, Turkey (2023) | M7.8 | KO.GAZ (KOERI national network) |
+| Lorca, Spain (2011) | M5.1 | XB.PS61 (IberArray temporary array) |
+| Tōhoku, Japan (2011) | M9.0 | PS.TSK (Tsukuba) |
+| Gorkha, Nepal (2015) | M7.8 | IO.EVN (Indian Ocean GSN) |
+| Pazarcık, Turkey (2023) | M7.8 | KO.GAZ (KOERI national network) |
 
 Selecting a preset flies the map to its epicentre and marks it with a pulsing
 cyan circle. Pressing **▶ Replay** streams the real waveform sample by sample
@@ -117,7 +117,7 @@ S-wave, and a final detection card with the inferred magnitude.
   <img src="docs/images/03-web-lorca-epicenter.jpg" alt="Lorca epicentre highlighted on the map during replay" width="820"/>
 </p>
 
-### 🌐 Mode 3 — Replay *any* recent earthquake from USGS
+### ▪ Mode 3 — Replay *any* recent earthquake from USGS
 
 Click any earthquake on the live USGS layer of the map → popup → **"▶ Replay
 this earthquake"**. The backend asks the Python service for the event's
@@ -127,13 +127,13 @@ downloads the seismogram, resamples it to 100 Hz, and streams it to the Arduino
 exactly like Mode 2. The resulting detection card is tagged **"USGS · <id>"** to
 distinguish it from preset replays.
 
-> 💡 **Recommended for the live demo:** events of **M ≥ 4.5** — they download in
+> Recommended for the live demo: events of **M ≥ 4.5** — they download in
 > 3–18 s and yield full, clean waveforms. Smaller events still work but are
 > slower (≈30 s) and the magnitude proxy inflates them.
 
 ---
 
-## 🏗️ Architecture
+## ▸ Architecture
 
 The three modes share a single pipeline. The waveform never lives in the
 Arduino's flash — it is **streamed sample by sample over USB serial** (the only
@@ -178,7 +178,7 @@ arduino ──► {"event":"detection",...}\n      when the FSM closes
 
 ---
 
-## 🔧 Hardware
+## ▸ Hardware
 
 <p align="center">
   <img src="docs/images/04-hardware-components.jpg" alt="Arduino UNO + MPU6050 + 3 LEDs + buzzer + servo on a breadboard, all powered" width="640"/>
@@ -188,9 +188,9 @@ arduino ──► {"event":"detection",...}\n      when the FSM closes
 |---|---|
 | A4 / A5 | MPU6050 IMU (I²C: SDA / SCL) |
 | 5 V / GND | Power rails for the breadboard |
-| D5 | 🟢 Green LED (idle) |
-| D6 | 🟡 Yellow LED (P-wave detected) |
-| D7 | 🔴 Red LED (S-wave detected) |
+| D5 | Green LED (idle) |
+| D6 | Yellow LED (P-wave detected) |
+| D7 | Red LED (S-wave detected) |
 | D8 | Passive buzzer |
 | D9 | SG90 servo (visual "needle"), with 100 µF cap for stability |
 | 12 / 11 / 4 / 3 / A1 / A0 | 16×2 LCD in 4-bit parallel mode |
@@ -223,7 +223,7 @@ implements:
 
 ---
 
-## ⚡ Quick start
+## ▸ Quick start
 
 ### Prerequisites
 
@@ -271,7 +271,7 @@ Open **<http://127.0.0.1:5180>** and confirm the indicator says
 
 ---
 
-## 🧠 How it works (in depth)
+## ▸ How it works (in depth)
 
 ### Live sensor (Mode 1)
 The MPU6050 is read at 100 Hz. The sketch computes the dynamic acceleration
@@ -316,7 +316,7 @@ otherwise freeze the firmware.
 
 ---
 
-## ✅ Validation results
+## ▸ Validation results
 
 End-to-end validation with real earthquakes and the connected hardware.
 
@@ -350,20 +350,20 @@ did not need to intervene).
 
 ---
 
-## 🛠️ Tech stack
+## ▸ Tech stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-  <img src="https://img.shields.io/badge/ObsPy-FF7700?style=for-the-badge" alt="ObsPy"/>
+  <img src="https://img.shields.io/badge/Arduino-ffffff?style=for-the-badge&logo=arduino&logoColor=ffffff&labelColor=000000" alt="Arduino"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-ffffff?style=for-the-badge&logo=c%2B%2B&logoColor=ffffff&labelColor=000000" alt="C++"/>
+  <img src="https://img.shields.io/badge/Node.js-ffffff?style=for-the-badge&logo=nodedotjs&logoColor=ffffff&labelColor=000000" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-ffffff?style=for-the-badge&logo=express&logoColor=ffffff&labelColor=000000" alt="Express"/>
+  <img src="https://img.shields.io/badge/SQLite-ffffff?style=for-the-badge&logo=sqlite&logoColor=ffffff&labelColor=000000" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/Vite-ffffff?style=for-the-badge&logo=vite&logoColor=ffffff&labelColor=000000" alt="Vite"/>
+  <img src="https://img.shields.io/badge/React-ffffff?style=for-the-badge&logo=react&logoColor=ffffff&labelColor=000000" alt="React"/>
+  <img src="https://img.shields.io/badge/Leaflet-ffffff?style=for-the-badge&logo=leaflet&logoColor=ffffff&labelColor=000000" alt="Leaflet"/>
+  <img src="https://img.shields.io/badge/Python-ffffff?style=for-the-badge&logo=python&logoColor=ffffff&labelColor=000000" alt="Python"/>
+  <img src="https://img.shields.io/badge/Flask-ffffff?style=for-the-badge&logo=flask&logoColor=ffffff&labelColor=000000" alt="Flask"/>
+  <img src="https://img.shields.io/badge/ObsPy-ffffff?style=for-the-badge&labelColor=000000" alt="ObsPy"/>
 </p>
 
 - **Firmware**: C++ (Arduino IDE), Adafruit MPU6050 + Sensor libs, LiquidCrystal, Servo, AVR Wire with timeout.
@@ -374,7 +374,7 @@ did not need to intervene).
 
 ---
 
-## 📂 Repository layout
+## ▸ Repository layout
 
 ```
 SeismoLore/
@@ -404,7 +404,11 @@ SeismoLore/
 
 ---
 
-## 🌐 Part of the WorldLore ecosystem
+## ▸ Part of the WorldLore ecosystem
+
+<p align="center">
+  <img src="docs/images/logo-worldlore.png" alt="WorldLore" width="90"/>
+</p>
 
 SeismoLore is one of the projects in the **WorldLore** ecosystem — a family of
 tools sharing the *"Lore"* suffix that aims to make complex real-world data
@@ -416,7 +420,7 @@ can coexist with the WorldLore stack on the same machine.
 
 ---
 
-## 🎓 Academic context
+## ▸ Academic context
 
 Final project for **Universidad Camilo José Cela (UCJC), 2025–2026**. Three
 companion documents are kept in the repository:
@@ -437,7 +441,7 @@ hardcoded script would miss.
 
 ---
 
-## 📄 License
+## ▸ License
 
 [MIT](LICENSE) — feel free to learn from it, fork it, extend it. If you build
 something interesting on top, drop me a line.
@@ -445,6 +449,6 @@ something interesting on top, drop me a line.
 ---
 
 <p align="center">
-  Built with ❤️ for <b>UCJC 2025–2026</b><br>
+  <sub>Built for <b>UCJC 2025–2026</b> · Part of the <b>WorldLore</b> ecosystem</sub><br>
   <sub>If you found this interesting, consider giving it a ⭐</sub>
 </p>
